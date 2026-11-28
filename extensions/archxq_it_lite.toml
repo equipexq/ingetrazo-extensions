@@ -1,5 +1,5 @@
 id = "archxq_it_lite"
-version = "0.15.0"
+version = "0.16.0"
 author = "Orlando Souza · XQ"
 author_url = "https://github.com/equipexq"
 
@@ -7,8 +7,8 @@ license = "GPL-3.0-or-later"
 
 repository = "https://github.com/equipexq/archxq-it-lite"
 
-download = "https://github.com/equipexq/archxq-it-lite/releases/download/v0.15.0/archxq_it_lite-v0.15.0.zip"
-sha256 = "ec5ed3c3083cb5252846458ce10634cd2b77b939dbc2a822a6f3b5ed0afb7837"
+download = "https://github.com/equipexq/archxq-it-lite/releases/download/v0.16.0/archxq_it_lite-v0.16.0.zip"
+sha256 = "8609c1d102b00451b75fde6ba3fafe398ae42d319b385a41ec0204be83f602bb"
 
 ingetrazo = "0.5.8"
 
