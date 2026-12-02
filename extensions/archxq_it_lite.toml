@@ -1,5 +1,5 @@
 id = "archxq_it_lite"
-version = "0.16.1"
+version = "0.17.0"
 author = "Orlando Souza · XQ"
 author_url = "https://github.com/equipexq"
 
@@ -7,8 +7,8 @@ license = "GPL-3.0-or-later"
 
 repository = "https://github.com/equipexq/archxq-it-lite"
 
-download = "https://github.com/equipexq/archxq-it-lite/releases/download/v0.16.1/archxq_it_lite-v0.16.1.zip"
-sha256 = "f6528c8d8647bb5df9e0a60cfbf15dfbef1e741ac7c497c7daec56e87f7028e5"
+download = "https://github.com/equipexq/archxq-it-lite/releases/download/v0.17.0/archxq_it_lite-v0.17.0.zip"
+sha256 = "c473079ec49425f12e3ef5f36d3fdd05e07324286d86db7d8cd1070ca70fd2ee"
 
 ingetrazo = "0.5.8"
 
@@ -22,6 +22,6 @@ en = "ArchXQ IT Lite · Architecture by phases"
 pt = "ArchXQ IT Lite · Arquitetura por fases"
 
 [summary]
-es = "Proyecto por fases sobre niveles reales: terreno con excavaciones y rellenos en rampa, muros rectos, curvos y muros cortina, y pilares en fila o en malla que se ajustan a las caras de los muros. En inglés, portugués y alemán."
-en = "A project by phases on real levels: the plot with excavations and fills on ramps, straight, curved and curtain walls, and columns in rows or grids that snap to the wall faces. In English, Portuguese and German."
-pt = "Projeto por fases sobre níveis reais: terreno com escavações e aterros em rampa, paredes retas, curvas e cortina de vidro, e pilares em fila ou em malha que se alinham às faces das paredes. Em inglês, português e alemão."
+es = "Proyecto por fases sobre niveles reales: terreno con excavaciones y rellenos en rampa, muros rectos, curvos y muros cortina, pilares en fila o en malla que se ajustan a las caras de los muros, y 8 000 objetos 3D gratis (muebles e interiores, a tamaño real). En inglés, portugués y alemán."
+en = "A project by phases on real levels: the plot with excavations and fills on ramps, straight, curved and curtain walls, columns in rows or grids that snap to the wall faces, and 8,000 free 3D objects (furniture and interiors, at real size). In English, Portuguese and German."
+pt = "Projeto por fases sobre níveis reais: terreno com escavações e aterros em rampa, paredes retas, curvas e cortina de vidro, pilares em fila ou em malha que se alinham às faces das paredes, e 8 000 objetos 3D grátis (móveis e interiores, em tamanho real). Em inglês, português e alemão."
